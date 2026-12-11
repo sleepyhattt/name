@@ -1,16 +1,16 @@
 const IMAGE_SRCS = [
 
-  "https://raw.githack.com/sleepyhattt/name/b85a9af25aded4f62132ec216b05cd0dabae8fb5/Black%20Square.jpeg",
+  "https://raw.githack.com/sleepyhattt/name/7bdb046c34a8be96d5356bcb02656c1fdf1b8a27/%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D0%B8%CC%86%20%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82%20%D0%9C%D0%B0%D0%BB%D0%B5%D0%B2%D0%B8%D1%87%D0%B0.jpeg",
 
   "https://raw.githack.com/sleepyhattt/name/b85a9af25aded4f62132ec216b05cd0dabae8fb5/Girl%20With%20The%20Pearl%20Earring.jpeg",
 
-  "https://raw.githack.com/sleepyhattt/name/01725181349a38bd763e9b2530750b8a278741db/The%20Lovers.jpeg",
+  "https://raw.githack.com/sleepyhattt/name/7bdb046c34a8be96d5356bcb02656c1fdf1b8a27/The%20Lovers.jpeg",
 
   "https://raw.githack.com/sleepyhattt/name/b85a9af25aded4f62132ec216b05cd0dabae8fb5/Scream.jpeg",
 
   "https://raw.githack.com/sleepyhattt/name/b85a9af25aded4f62132ec216b05cd0dabae8fb5/The%20Kiss.jpeg",
 
-  "https://raw.githack.com/sleepyhattt/name/d9cf87201707ef0fe6bbf1523c225fd64f217be1/Starry%20Night.jpeg"
+  "https://raw.githack.com/sleepyhattt/name/7bdb046c34a8be96d5356bcb02656c1fdf1b8a27/The%20Starry%20Night.jpeg"
 
 ];
 
